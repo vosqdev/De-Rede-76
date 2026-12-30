@@ -1,0 +1,8 @@
+{
+  "name": "De Rede 76 Dronten (denk mee)",
+  "description": "Digitaal participatieplatform voor een transformatieverkenning van de rede in het centrum van Dronten",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
